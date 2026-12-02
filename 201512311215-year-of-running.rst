@@ -35,8 +35,8 @@ thing I did manage to do back in 2007, was actually buying running trainers!
 Eight years later, I picked up these same running trainers. But I also needed
 a plan. A plan to follow to the letter. Without a good plan, I was doomed to
 fail. This plan came in the form of a 
-`Couch to 5K`_ program—also promoted by the NHS_. The NHS makes a handy
-podcast available, but I instead opted for using a `C25K app`_ on my
+Couch to 5K program—also promoted by the NHS_. The NHS makes a handy
+podcast available, but I instead opted for using a C25K app on my
 Pebble_. It is very basic, but it does do the trick. Couch to 5K requires you
 to do three runs per week, gradually pushing you from *walk a few minutes* to
 *run for 30 minutes*. I choose to run on Monday, Wednesday and Friday,
@@ -96,10 +96,8 @@ good luck! Perhaps a marathon later in 2016‽
 
 Enjoy the last hours of 2015, and **Happy New Year**!
 
-.. _`PHP 7`: http://php.net/archive/2015.php#id2015-12-03-1
-.. _`Couch to 5K`: http://www.coolrunning.com/engine/2/2_3/181.shtml
-.. _NHS: http://www.nhs.uk/Livewell/c25k/Pages/couch-to-5k-plan.aspx
-.. _`C25K app`: https://apps.getpebble.com/en_US/application/52e81bd9afe0908ce9000002
+.. _`PHP 7`: https://php.net/archive/2015.php#id2015-12-03-1
+.. _NHS: https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/
 .. _Pebble: https://www.pebble.com/
 .. _`Queen's Park`: https://en.wikipedia.org/wiki/Queen%27s_Park,_London#Queen.27s_Park
 .. _`PHP Benelux`: https://conference.phpbenelux.eu/2015/
@@ -108,7 +106,7 @@ Enjoy the last hours of 2015, and **Happy New Year**!
 .. _`The Race Organiser`: http://www.theraceorganiser.com/
 .. _finished : https://runkeeper.com/user/derickr/activity/546499946
 .. _`Central Park`: https://www.jpmorganchasecc.com/events.php?city_id=6
-.. _`Vitality British 10K London Run`: http://www.thebritish10klondon.co.uk/
+.. _`Vitality British 10K London Run`: https://www.londonmarathonevents.co.uk/london-10000
 .. _`Kew Gardens 10K`: https://www.richmondrunningfestival.com/
 .. _`Run the River`: https://www.teachfirst.org.uk/run-river-2015
 .. _beer: https://untappd.com/
