@@ -1,0 +1,51 @@
+Friday Night Dinner: Café François
+==================================
+
+.. articleMetaData::
+   :Where: 14-16 Stoney Street, London, SE1 9AD, United Kingdom
+   :Date: 2026-12-19 17:30 Europe/London
+   :Tags: blog, fnd
+   :Cuisine: French
+   :Short: cafe-francois
+   :URL: https://www.cafefrancois.london/
+   :Costs: Starters: £5-£22; Mains: £24-£29; Wines from £40
+   :Rating: 3
+   :Author: Derick Rethans
+
+Café François bills itself as an all day bistro. It's situated in a new
+development tucked under the railway arches leading towards London Bridge, and
+it's right next to Borough Market.
+
+We were sat upstairs. I arrived a little later than my wife, and they were
+adamant I could not go to find her myself, and had to be chaperoned. I don't
+know what that was about. The interior is nice and modern. The seats were a
+little cramped, especially because we sat at 90° from each other, and as a
+tall person I then never know where my legs go.
+
+For our starters, my wife ordered the Oeufs Mimosa, or devilled eggs as I
+would call them. I had the snails, as Escargots as they call them. These were
+served in a proper garlic butter sauce. However, the bread was toasted which
+made it really hard to dip up all that tastiness. With our starters we also
+enjoyed a glass of bubbly — we had something to celebrate.
+
+For her main, my wife chose the Steak Frites. The steak was well-cooked, but
+the presentation was a little off. The fries looked simply thrown up onto the
+place, slightly to the left of the cut of meat. I had the Pork Chop with
+Mustard sauce. The sauce was punchy, as expected, and the pork well cooked. We
+ordered a side of green beans, which were nice, but pushed the amount of food
+slightly over the "too much" scale. We were therefore not interested in the
+unlimited chocolate mousse for a fiver.
+
+The dining room was not noisy, even though it was full of people. We could
+actually hear one another well. In the end, I thought it was a little pricier
+for what it was, but I wouldn't go as far as calling it pretentious. It was a
+reasonable meal, at a good location. There are nicer places around though.
+
+.. carousel::
+   :name: cafe-francois
+   :directory: https://s3.drck.me/derickrethans-images.s3.uk.io.cloud.ovh.net/friday-night-dinners/
+   :cafe-francois-1: Oeufs Mimosa
+   :cafe-francois-2: Escargots
+   :cafe-francois-3: Pork Chop
+   :cafe-francois-4: Steak Frites
+   :cafe-francois-5: Green Beans
