@@ -3,7 +3,7 @@ Friday Night Dinner: Café François
 
 .. articleMetaData::
    :Where: 14-16 Stoney Street, London, SE1 9AD, United Kingdom
-   :Date: 2026-12-19 17:30 Europe/London
+   :Date: 2026-12-18 17:30 Europe/London
    :Tags: blog, fnd
    :Cuisine: French
    :Short: cafe-francois
